@@ -768,18 +768,16 @@ main + .ftr { margin-top: calc(var(--fade) * -0.35); }
 }
 .ao--1 { left: 3vw;   top: 13vh;    width: 15vw; aspect-ratio: 4 / 5; --r0: -8deg; }
 .ao--2 { right: 4vw;  top: 16vh;    width: 13vw; aspect-ratio: 3 / 4; --r0: 7deg; }
-.ao--3 { right: 8vw;  bottom: 7vh;  width: 18vw; aspect-ratio: 4 / 3; --r0: -5deg; }
 .ao--4 { left: 7vw;   bottom: 6vh;  width: 12vw; aspect-ratio: 4 / 5; --r0: 9deg; }
 .ao--5 { left: 27vw;  top: 11vh;    width: 9vw;  aspect-ratio: 4 / 5; --r0: 12deg; }
-.ao--6 { right: 30vw; bottom: 4vh;  width: 10vw; aspect-ratio: 4 / 5; --r0: -10deg; }
+.ao--6 { right: 8vw;  bottom: 6vh;  width: 13vw; aspect-ratio: 4 / 5; --r0: -7deg; } /* no lugar da foto do Nós Dois (29/11/2026) */
 @media (max-width: 760px) {
   .about-open { height: 180svh; }
   .ao--1 { width: 34vw; left: 2vw; top: 11svh; }
   .ao--2 { width: 28vw; right: 3vw; top: 14svh; }
-  .ao--3 { width: 42vw; right: 3vw; bottom: 8svh; }
   .ao--4 { width: 28vw; left: 4vw; bottom: 9svh; }
   .ao--5 { width: 20vw; left: 40vw; top: 9svh; }
-  .ao--6 { width: 22vw; right: auto; left: 38vw; bottom: 3svh; }
+  .ao--6 { width: 30vw; right: 4vw; bottom: 8svh; }
 }
 /* "When I'm not designing…" sits in a dark plum block (02/11/2026, like the founder's note at THURO) */
 .outside--dark { background: var(--ink); color: var(--ivory); }
