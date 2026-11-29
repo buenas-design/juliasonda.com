@@ -1924,3 +1924,29 @@ html.mh-lb-open { overflow: hidden; }
 .mh-story__label { margin: 0 0 10px; padding-top: 12px; border-top: 1px solid var(--tomato); width: fit-content; font: 600 0.74rem/1.4 var(--f-sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--berry); }
 .mh-story p { margin: 0; font-size: 1.04rem; line-height: 1.6; color: var(--ink); text-wrap: pretty; }
 @media (max-width: 760px) { .mh-story { grid-template-columns: minmax(0, 1fr); gap: 22px; } }
+
+/* ───────── Showreel (juliasonda.com/showreel, 29/11/2026; content/showreel.yml) ─────────
+   Só o vídeo (ela pediu para tirar todo texto), no meio da tela, do maior tamanho que cabe inteiro; o botão do som é só o
+   alto-falante (o nome fica no aria-label). */
+.sr-hero { min-height: 100vh; min-height: 100svh; display: flex; align-items: center; padding: 96px 0 48px; }
+.sr-hero > .wrap { width: 100%; }
+.sr-player { position: relative; margin: 0 auto; width: min(100%, calc((100vh - 170px) * 16 / 9)); width: min(100%, calc((100svh - 170px) * 16 / 9));
+  border-radius: var(--radius, 16px); overflow: hidden; aspect-ratio: 16 / 9; background: #F3EEE1;
+  box-shadow: 0 24px 60px -30px rgba(58, 28, 30, 0.45); }
+.sr-video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.sr-sound { position: absolute; right: 16px; bottom: 16px; display: grid; place-items: center; width: 44px; height: 44px;
+  border: 0; border-radius: 50%; cursor: pointer; background: rgba(251, 236, 233, 0.92); color: #3A1C1E;
+  box-shadow: 0 6px 18px -8px rgba(58, 28, 30, 0.5); transition: background 0.2s; }
+.sr-sound:hover { background: #fff; }
+.sr-sound:focus-visible { outline: 2px solid #F56645; outline-offset: 3px; }
+/* alto-falante desenhado em CSS: as ondas acendem quando o som está ligado */
+.sr-sound__icon { position: relative; width: 17px; height: 14px; }
+.sr-sound__icon::before { content: ""; position: absolute; left: 0; top: 3px; width: 9px; height: 8px; background: currentColor;
+  clip-path: polygon(0 25%, 35% 25%, 100% -20%, 100% 120%, 35% 75%, 0 75%); }
+.sr-sound__icon::after { content: ""; position: absolute; right: 0; top: 2px; width: 6px; height: 10px; border: 2px solid currentColor;
+  border-left: 0; border-radius: 0 10px 10px 0; opacity: 0.3; }
+.sr-sound[aria-pressed="true"] .sr-sound__icon::after { opacity: 1; }
+@media (max-width: 760px) {
+  .sr-hero { min-height: 0; padding: 92px 0 36px; }
+  .sr-sound { right: 10px; bottom: 10px; width: 38px; height: 38px; }
+}
