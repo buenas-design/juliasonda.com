@@ -1,16 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>Julia Sonda · White-label design notes</title>
     <link>https://juliasonda.com/blog/</link>
     <atom:link href="https://juliasonda.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on white-label design and branding for agencies.</description>
     <language>en</language>
+    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 GMT</lastBuildDate>
     <item>
       <title>White-label design, from the designer&apos;s side</title>
       <link>https://juliasonda.com/blog/what-is-white-label-design/</link>
       <guid>https://juliasonda.com/blog/what-is-white-label-design/</guid>
       <pubDate>Sun, 01 Nov 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Julia Sonda</dc:creator>
+      <category>White-label basics</category>
       <description>What white-label design means for an agency, how a project actually runs and what stays with you, explained by a designer who works this way.</description>
     </item>
     <item>
@@ -18,35 +21,45 @@
       <link>https://juliasonda.com/blog/when-to-outsource-design/</link>
       <guid>https://juliasonda.com/blog/when-to-outsource-design/</guid>
       <pubDate>Sun, 01 Nov 2026 09:00:00 GMT</pubDate>
-      <description>Seven signs it&apos;s time for a small agency or studio to bring in design help, and how to decide between hiring, outsourcing or waiting a little.</description>
+      <dc:creator>Julia Sonda</dc:creator>
+      <category>Growing a studio</category>
+      <description>When to outsource design: seven signs a small agency or studio needs design help, and how to choose between hiring, outsourcing or waiting a little.</description>
     </item>
     <item>
       <title>High standards, without the burnout</title>
       <link>https://juliasonda.com/blog/design-quality-without-burnout/</link>
       <guid>https://juliasonda.com/blog/design-quality-without-burnout/</guid>
       <pubDate>Sun, 01 Nov 2026 09:00:00 GMT</pubDate>
-      <description>High design standards don&apos;t have to depend on one exhausted person. Practical ways for studio and agency owners to protect quality and their own energy.</description>
+      <dc:creator>Julia Sonda</dc:creator>
+      <category>Growing a studio</category>
+      <description>Design quality without burnout: practical ways for studio and agency owners to keep high standards without depending on one exhausted person.</description>
     </item>
     <item>
       <title>What to hand over first, and what to keep</title>
       <link>https://juliasonda.com/blog/what-design-work-to-outsource/</link>
       <guid>https://juliasonda.com/blog/what-design-work-to-outsource/</guid>
       <pubDate>Sun, 01 Nov 2026 09:00:00 GMT</pubDate>
-      <description>Not sure what to delegate first? What an agency or studio should keep, what to hand over to an outside designer first and what to be careful with.</description>
+      <dc:creator>Julia Sonda</dc:creator>
+      <category>Growing a studio</category>
+      <description>What to outsource as an agency or studio: the design work to hand over first, what to keep with your team and what to be careful with at the start.</description>
     </item>
     <item>
       <title>How to outsource a brand identity and still own it</title>
       <link>https://juliasonda.com/blog/white-label-branding-for-agencies/</link>
       <guid>https://juliasonda.com/blog/white-label-branding-for-agencies/</guid>
       <pubDate>Sun, 01 Nov 2026 09:00:00 GMT</pubDate>
-      <description>A practical guide for agencies outsourcing a brand identity: the creative direction, the brief, the concepts, the feedback and the final files.</description>
+      <dc:creator>Julia Sonda</dc:creator>
+      <category>White-label branding</category>
+      <description>Outsourcing a brand identity? Decide who owns the creative direction, then get the brief, the concepts, feedback rounds and final files right.</description>
     </item>
     <item>
       <title>What to ask a white-label designer before you say yes</title>
       <link>https://juliasonda.com/blog/questions-to-ask-a-white-label-designer/</link>
       <guid>https://juliasonda.com/blog/questions-to-ask-a-white-label-designer/</guid>
       <pubDate>Sun, 01 Nov 2026 09:00:00 GMT</pubDate>
-      <description>Ten questions to ask before hiring a white-label designer for your agency, and what a good answer sounds like, from the designer&apos;s side of the table.</description>
+      <dc:creator>Julia Sonda</dc:creator>
+      <category>Hiring a designer</category>
+      <description>Ten questions to ask before hiring a white-label designer for your agency, and what a good answer sounds like, from a designer who works this way.</description>
     </item>
   </channel>
 </rss>
