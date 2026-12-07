@@ -653,7 +653,7 @@ main > :has(+ .cta) { padding-bottom: clamp(40px, 4.5vw, 64px); }
 /* every page melts into the plum footer: the top of the footer is a long, gentle fade
    from whatever colour the page has there (same on all pages, with or without a CTA) */
 .ftr {
-  --fade: clamp(300px, 24vw, 400px);   /* same soft fade on phones; a bit shorter on big screens (01/11/2026) */
+  --fade: clamp(150px, 13vw, 210px);   /* 07/12/2026: bem mais curto (era 300–400px; ela: "muito espaço desde o último botão até o rodapé") */
   background: linear-gradient(180deg, transparent 0, color-mix(in srgb, var(--berry-deep) 50%, transparent) calc(var(--fade) * 0.5), var(--berry-deep) var(--fade));
   background: linear-gradient(180deg in oklab, transparent 0,
     color-mix(in oklab, transparent, var(--berry-deep) 4%) calc(var(--fade) * 0.0625),
@@ -673,39 +673,32 @@ main > :has(+ .cta) { padding-bottom: clamp(40px, 4.5vw, 64px); }
     color-mix(in oklab, transparent, var(--berry-deep) 96%) calc(var(--fade) * 0.9375),
     var(--berry-deep) var(--fade));
 }
-.ftr { color: var(--ivory); padding-top: calc(var(--fade) * 0.8); padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px)); overflow: hidden; }
+.ftr { color: var(--ivory); padding-top: calc(var(--fade) * 0.62); padding-bottom: calc(26px + env(safe-area-inset-bottom, 0px)); overflow: hidden; }
 /* the fade starts a little behind the end of the page (behind the closing button, when there is one),
    so "Let's talk!" sits closer to the content while the gradient keeps its softness (her call, 01/11/2026) */
-main + .ftr { margin-top: calc(var(--fade) * -0.35); }
-.ftr__cta { display: inline-flex; align-items: baseline; gap: 18px; font: 400 clamp(2.8rem, 7vw, 6.2rem)/1 var(--f-display); color: var(--sage); text-decoration: none; }
-.ftr__cta .arrow { font-family: var(--f-sans); font-style: normal; font-size: 0.6em; color: var(--accent-light); transition: transform .35s var(--ease); }
-.ftr__cta:hover .arrow { transform: translateX(10px); }
-.ftr__rows { list-style: none; margin: clamp(28px, 3vw, 44px) 0 0; padding: 0; border-top: 1px solid var(--line-light); }
-.ftr__rows a { display: flex; justify-content: space-between; align-items: center; padding-block: clamp(14px, 1.8vw, 22px); border-bottom: 1px solid var(--line-light); font: 600 clamp(1.3rem, 2.6vw, 2.2rem)/1 var(--f-sans); letter-spacing: -0.01em; text-transform: uppercase; text-decoration: none; transition: color .25s, padding .35s var(--ease); }
-.ftr__rows .arrow { color: var(--accent-light); }
-.ftr__rows a:hover { color: var(--sage); padding-left: 12px; }
-.ftr__cols { display: grid; grid-template-columns: 1.4fr 1fr auto; gap: 18px 40px; margin-top: clamp(28px, 3vw, 44px); font-size: 0.92rem; color: rgba(235, 227, 214, 0.75); }
-.ftr__studio { margin-top: 10px; }
+main + .ftr { margin-top: calc(var(--fade) * -0.3); }
+/* a página de projeto acaba rente ao "Next Project": um pouco mais de folga para ficar como as outras (~130px no computador) */
+.is-project .ftr { padding-top: calc(var(--fade) * 0.62 + clamp(48px, 5vw, 76px)); }
+/* 07/12/2026: rodapé em colunas (referências dela: THURO, Cember Studio, Amanda Simmons): um parágrafo, o menu, as redes,
+   o nome grande na fonte dos títulos (peso normal) e uma linha pequena. Sem caixa alta, sem setas em fila, sem linhas finas */
+.ftr__cols { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 0.7fr) minmax(0, 0.7fr); gap: 32px clamp(28px, 4vw, 64px); align-items: start; font-size: 1.05rem; line-height: 1.6; }
+.ftr__about { display: grid; gap: 14px; justify-items: start; max-width: 30rem; color: rgba(251, 236, 233, 0.82); }
 .ftr__studio strong { color: var(--ivory); font-weight: 600; }
-.ftr__studio a { color: var(--ivory); text-decoration-color: rgba(235, 227, 214, 0.5); }
-.ftr__studio a:hover { color: var(--sage); }
-.ftr__nav { display: flex; gap: 24px; }
-.ftr__nav a { color: var(--ivory); text-decoration: none; font-weight: 600; }
-.ftr__nav a:hover { color: var(--sage); }
-.ftr__mark {
-  margin: clamp(32px, 4vw, 56px) 0 0;
-  padding-inline: var(--gutter);
-  font: 700 clamp(2.5rem, 16vw, 14.4rem)/0.9 var(--f-display);
-  letter-spacing: -0.025em;
-  white-space: nowrap;
-  text-align: center;
-  color: var(--sage);
-  opacity: 0.92;
+.ftr__studio a { color: var(--ivory); text-decoration-color: rgba(251, 236, 233, 0.5); }
+.ftr__studio a:hover, .ftr__talk:hover, .ftr__list a:hover, .ftr__base a:hover { color: var(--sage); }
+.ftr__talk { margin-top: 6px; color: var(--ivory); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 6px; text-decoration-color: var(--accent-light); }
+.ftr__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.ftr__list a { color: var(--ivory); text-decoration: none; }
+.ftr__call { text-decoration: underline !important; text-decoration-thickness: 1.5px !important; text-underline-offset: 6px; text-decoration-color: var(--accent-light) !important; }
+/* o nome ocupa a largura da página, em peso normal: o tamanho foi medido para "Julia Sonda" na Florentia ir de margem a margem
+   (17,3vw enquanto a página cresce; 239px quando o conteúdo para de crescer). Se mudar o nome ou a fonte, medir de novo */
+.ftr__mark { margin: clamp(40px, 5vw, 76px) 0 0; font: 400 min(17.3vw, 239px)/0.86 var(--f-display); letter-spacing: -0.02em; white-space: nowrap; text-align: center; color: var(--sage); }
+.ftr__base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-top: clamp(18px, 2vw, 28px); font-size: 0.92rem; color: rgba(251, 236, 233, 0.7); }
+.ftr__base a { color: inherit; text-decoration: none; }
+@media (max-width: 860px) {
+  .ftr__cols { grid-template-columns: 1fr 1fr; }
+  .ftr__about { grid-column: 1 / -1; }
 }
-.ftr__base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--line-light); font-size: 0.82rem; color: rgba(235, 227, 214, 0.65); }
-.ftr__base a { text-decoration: none; }
-.ftr__base a:hover { color: var(--ivory); }
-@media (max-width: 760px) { .ftr__cols { grid-template-columns: 1fr; } }
 
 /* ───────── page heads (work, about, contact) ───────── */
 .page-head { padding: calc(var(--hdr) + clamp(40px, 5vw, 80px)) 0 clamp(32px, 3.5vw, 52px); }
@@ -977,7 +970,7 @@ img.pile--cut { border-radius: 0; box-shadow: none; object-fit: contain; filter:
 
 /* 8. O convite: faixa malva (era coral até 04/12/2026) de ponta a ponta, título enorme em 3 linhas que entram de lados alternados conforme a página
       rola (data-scrub), depois o texto e o botão. Sem imagem. A cor continua atrás do rodapé, para o degradê dele sair do coral. */
-.ab-end { overflow-x: clip; padding-block: clamp(64px, 7vw, 110px) clamp(112px, 11vw, 160px); background: var(--accent); color: var(--ivory); }
+.ab-end { overflow-x: clip; padding-block: clamp(64px, 7vw, 110px) clamp(64px, 7vw, 100px); background: var(--accent); color: var(--ivory); }
 .ab-end__in { display: grid; gap: clamp(26px, 3vw, 40px); }
 .ab-end__title { display: grid; font: 400 clamp(3.1rem, 11.2vw, 10.6rem)/1 var(--f-display); letter-spacing: -0.02em; }
 .ab-end__line { display: block; opacity: calc(var(--k, 1) * 1.8); transform: translateX(calc((1 - var(--k, 1)) * -62vw)); will-change: transform; }
