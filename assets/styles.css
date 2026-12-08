@@ -1948,3 +1948,103 @@ html.mh-lb-open { overflow: hidden; }
   .sr-hero { min-height: 0; padding: 92px 0 36px; }
   .sr-sound { right: 10px; bottom: 10px; width: 38px; height: 38px; }
 }
+
+/* ───────── Apresentação para uma agência (content/private.yml, kind: intro; 08/12/2026) ─────────
+   Peças do site (abertura do About, faixa vinho, serviços da Home, setores, How I work, painéis, depoimentos, convite)
+   mais as ferramentas e os preços. Sem rótulo em caixa alta, sem linha de um lado só, sem numeração. */
+.hi-tools { background: var(--ivory); }
+.hi-tools .hm-ind__flow { font-size: clamp(1.7rem, 3.6vw, 3.4rem); }
+.hi-tools__text { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(18px, 2.4vw, 40px); max-width: 62rem; margin-top: clamp(8px, 1vw, 16px); }
+.hi-tools__text p { margin: 0; font-size: 1.04rem; line-height: 1.6; color: #4A2B2D; text-wrap: pretty; }
+.hi-tools__text p:last-child { --d: 0.15s; }
+@media (max-width: 760px) { .hi-tools__text { grid-template-columns: minmax(0, 1fr); } }
+
+/* preços: bloco vinho, texto claro, números na Florentia */
+.hi-price { position: relative; z-index: 1; padding-block: clamp(64px, 7vw, 112px); background: var(--berry); color: var(--ivory); }
+.hi-price__head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px clamp(32px, 5vw, 80px); align-items: end; margin-bottom: clamp(36px, 4.6vw, 72px); }
+.hi-price__title { color: var(--ivory); }
+.hi-price__intro { margin: 0; justify-self: end; max-width: 26rem; font-size: 1.04rem; line-height: 1.55; color: var(--accent-light); }
+.hi-price__grid { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: clamp(44px, 6vw, 104px); align-items: start; }
+.hi-price__side { display: grid; gap: clamp(44px, 5vw, 72px); }
+.hi-price__name { margin: 0 0 12px; font: 400 clamp(1.6rem, 2.5vw, 2.3rem)/1.1 var(--f-display); letter-spacing: -0.01em; }
+.hi-price__text { margin: 0; max-width: 34rem; font-size: 1.02rem; line-height: 1.58; color: rgba(251, 236, 233, 0.86); text-wrap: pretty; }
+.hi-price__text strong { color: var(--ivory); font-weight: 600; }
+.hi-price__big { margin: 0 0 12px; font: italic 400 clamp(2.2rem, 3.8vw, 3.4rem)/1 var(--f-display); color: var(--accent-light); }
+.hi-price__part--brand .hi-price__name { margin-bottom: 6px; }
+.hi-rates { width: 100%; margin-top: clamp(22px, 2.6vw, 34px); border-collapse: separate; border-spacing: 0 6px; }
+.hi-rates th { padding: 0 14px 6px; font: 500 0.88rem/1.3 var(--f-sans); text-align: left; color: var(--accent-light); }
+.hi-rates td { padding: 14px; background: rgba(251, 236, 233, 0.06); font-variant-numeric: tabular-nums; }
+.hi-rates td:first-child { border-radius: 12px 0 0 12px; }
+.hi-rates td:last-child { border-radius: 0 12px 12px 0; }
+.hi-rates__hours { font: 400 clamp(1.5rem, 2.2vw, 2rem)/1 var(--f-display); }
+.hi-rates__rate { font-size: 1.04rem; color: rgba(251, 236, 233, 0.86); }
+.hi-rates__fee { font: 400 clamp(1.5rem, 2.2vw, 2rem)/1 var(--f-display); color: var(--accent-light); }
+.hi-price__pay { margin: clamp(40px, 5vw, 72px) 0 0; max-width: 50rem; font: 400 clamp(1.25rem, 1.8vw, 1.6rem)/1.36 var(--f-display); color: var(--ivory); text-wrap: pretty; }
+@media (max-width: 900px) {
+  .hi-price__head, .hi-price__grid { grid-template-columns: minmax(0, 1fr); }
+  .hi-price__intro { justify-self: start; }
+}
+@media (max-width: 520px) {
+  .hi-rates th { padding-inline: 10px; font-size: 0.8rem; }
+  .hi-rates td { padding: 12px 10px; }
+  .hi-rates__rate { font-size: 0.94rem; }
+}
+
+/* convite final: o e-mail embaixo do botão */
+.hi-end__mail { font: 600 1.06rem/1.3 var(--f-sans); color: var(--on-accent); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
+.hi-end__mail:hover { color: var(--ink); }
+.hi-open .about-open__title { max-width: 14ch; }
+/* serviços: foto deitada (4:3), para os mockups não saírem cortados nas laterais */
+@media (min-width: 621px) { .hi-svc .hm-svc__item { grid-template-columns: minmax(0, 1fr) clamp(220px, 30vw, 430px); } }
+.hi-svc .hm-svc__photo { aspect-ratio: 4 / 3; }
+/* 08/12/2026 (ela): título de guia de investimento, taxa por hora, desconto do retainer e a linha de 40 h em negrito */
+.hi-open .about-open__title { max-width: 13ch; font-size: clamp(3rem, 6.6vw, 6.4rem); }
+.hi-price__main { display: grid; gap: clamp(44px, 5vw, 72px); }
+.hi-hourly { margin: 6px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.hi-hourly li { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 16px 18px; border-radius: 12px; background: rgba(251, 236, 233, 0.06); }
+.hi-hourly__what { display: grid; gap: 4px; }
+.hi-hourly__name { font: 400 clamp(1.25rem, 1.7vw, 1.5rem)/1.15 var(--f-display); }
+.hi-hourly__detail { font-size: 0.94rem; line-height: 1.45; color: rgba(251, 236, 233, 0.78); }
+.hi-hourly__price { flex: none; font: 400 clamp(1.3rem, 1.9vw, 1.7rem)/1.1 var(--f-display); color: var(--accent-light); white-space: nowrap; }
+.hi-rates__save { font-size: 1.02rem; color: rgba(251, 236, 233, 0.86); }
+.hi-rates tr.is-best td { background: var(--accent); color: var(--on-accent); }
+.hi-rates tr.is-best :is(.hi-rates__hours, .hi-rates__fee) { font-weight: 700; color: var(--on-accent); }
+.hi-rates tr.is-best :is(.hi-rates__rate, .hi-rates__save) { font-weight: 700; color: var(--on-accent); }
+@media (max-width: 520px) {
+  .hi-hourly li { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .hi-rates__save { font-size: 0.94rem; }
+}
+/* o título vai sempre em duas linhas inteiras ("Investment guide for" / "white-label design"), do tamanho que couber */
+.hi-open .about-open__title { max-width: none; font-size: clamp(1.8rem, 8.2vw, 6.2rem); line-height: 1.04; }
+/* abertura do guia: o título é mais largo que o do About, então as imagens terminam menores e nos cantos, sem cobrir o título */
+@media (min-width: 761px) {
+  .hi-open .mh-ao--1 { left: 4vw;   top: 11vh;    right: auto; bottom: auto; width: 10vw; }
+  .hi-open .mh-ao--2 { right: 4vw;  top: 11vh;    left: auto;  bottom: auto; width: 17vw; }
+  .hi-open .mh-ao--3 { right: 6vw;  bottom: 5vh;  left: auto;  top: auto;    width: 11vw; }
+  .hi-open .mh-ao--4 { left: 6vw;   bottom: 5vh;  right: auto; top: auto;    width: 15vw; }
+  .hi-open .mh-ao--5 { left: 30vw;  top: 9vh;     right: auto; bottom: auto; width: 7vw; }
+  .hi-open .mh-ao--6 { right: 30vw; bottom: 4vh;  left: auto;  top: auto;    width: 12vw; }
+}
+/* a tabela do retainer em linhas de grade: cada linha é um bloco só (sem as emendas finas entre as células) */
+.hi-rates, .hi-rates thead, .hi-rates tbody { display: block; }
+.hi-rates tr { display: grid; grid-template-columns: 1.15fr 1fr 1.25fr 0.8fr; align-items: center; }
+.hi-rates tbody tr { margin-top: 6px; border-radius: 12px; background: rgba(251, 236, 233, 0.06); }
+.hi-rates td, .hi-rates td:first-child, .hi-rates td:last-child { background: none; border-radius: 0; }
+.hi-rates tr.is-best { background: var(--accent); }
+.hi-rates tr.is-best td { background: none; }
+
+/* 08/12/2026 (guia de investimento, celular): "See the project" não quebra em duas linhas e as etiquetas sobem para
+   cima do link, à esquerda, sem deixar uma palavra sozinha */
+.is-private-intro .panel__go { white-space: nowrap; }
+@media (max-width: 620px) {
+  .is-private-intro .panel__bottom { flex-direction: column-reverse; align-items: flex-start; gap: 14px; }
+  .is-private-intro .panel__tags { text-align: left; }
+}
+/* 08/12/2026: o retainer sem tabela termina num convite para conversar */
+.hi-price__link { display: inline-block; margin-top: clamp(16px, 2vw, 22px); padding-bottom: 4px; border-bottom: 1.5px solid currentColor; font: 600 0.95rem/1.2 var(--f-sans); color: var(--ivory); }
+.hi-price__link:hover { color: var(--accent-light); }
+/* 08/12/2026: as duas taxas por hora lado a lado; embaixo, retainer e marca em duas colunas iguais */
+.hi-price .hi-price__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); margin-top: clamp(48px, 5.4vw, 84px); }
+.hi-price__part--retainer .hi-price__name, .hi-price__part--brand .hi-price__name { margin-bottom: 6px; }
+@media (min-width: 901px) { .hi-hourly { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+@media (max-width: 900px) { .hi-price .hi-price__grid { grid-template-columns: minmax(0, 1fr); } }
