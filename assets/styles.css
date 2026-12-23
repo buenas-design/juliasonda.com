@@ -731,6 +731,7 @@ main + .ftr { margin-top: calc(var(--fade) * -0.3); }
 .pm--text { width: 100%; max-width: 940px; margin-inline: auto; padding: clamp(28px, 3.5vw, 52px) clamp(20px, 6vw, 80px); display: grid; gap: 1em; font-size: 1.08rem; line-height: 1.65; }
 .pm--text strong { font-weight: 600; }
 .pm--text a { color: inherit; text-underline-offset: 3px; }
+.pm--credits { width: 100%; max-width: 940px; margin-inline: auto; padding: 0 clamp(20px, 6vw, 80px) clamp(24px, 2.6vw, 36px); display: grid; gap: 6px; font-size: 0.7rem; line-height: 1.5; color: #757575; }
 .pm--center { text-align: center; }
 .pm--right { text-align: right; }
 .pm--grid { display: flex; flex-wrap: wrap; justify-content: center; }
