@@ -736,6 +736,10 @@ main + .ftr { margin-top: calc(var(--fade) * -0.3); }
 .pm--grid { display: flex; flex-wrap: wrap; justify-content: center; }
 .pm--grid:not(.pm--full) { padding-inline: clamp(16px, 4%, 56px); }
 .pm__cell { min-width: 0; overflow: hidden; }
+/* a project with space between its pictures (portfolio.yml → gap): the same space inside a row; on a phone the wide
+   picture of the row goes on top and the tall ones share the line below */
+.pm--spaced { gap: var(--canvas-gap, 0); }
+@media (max-width: 680px) { .pm--spaced .pm__cell.is-wide { flex: 1 0 100% !important; order: -1; } }
 .pm--embed:not(.pm--full) { padding-inline: clamp(16px, 4%, 56px); }
 .pm__frame { position: relative; width: 100%; margin-inline: auto; }
 .pm__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
