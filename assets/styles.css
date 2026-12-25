@@ -741,6 +741,11 @@ main + .ftr { margin-top: calc(var(--fade) * -0.3); }
    picture of the row goes on top and the tall ones share the line below */
 .pm--spaced { gap: var(--canvas-gap, 0); }
 @media (max-width: 680px) { .pm--spaced .pm__cell.is-wide { flex: 1 0 100% !important; order: -1; } }
+/* a row that would be too small on a phone: two per line, the first one alone on top when the number is odd */
+@media (max-width: 600px) {
+  .pm--duo .pm__cell { flex: 1 0 50% !important; }
+  .pm--duo .pm__cell:first-child:nth-last-child(odd) { flex-basis: 100% !important; }
+}
 .pm--embed:not(.pm--full) { padding-inline: clamp(16px, 4%, 56px); }
 .pm__frame { position: relative; width: 100%; margin-inline: auto; }
 .pm__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
